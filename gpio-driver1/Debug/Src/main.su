@@ -1,0 +1,7 @@
+../Src/main.c:19:13:set_field	24	static
+../Src/main.c:29:5:validation	16	static
+../Src/main.c:37:5:gpio_init	32	static
+../Src/main.c:55:5:gpio_write	16	static
+../Src/main.c:62:5:gpio_read	16	static
+../Src/main.c:67:5:gpio_toggle	16	static
+../Src/main.c:77:5:main	24	static
