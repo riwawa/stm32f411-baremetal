@@ -2,6 +2,7 @@
 #define GPIO_H
 
 #include <stdint.h>
+#include "stm32f4xx.h"
 
 #define GPIO_MODO_ENTRADA   0
 #define GPIO_MODO_SAIDA     1
